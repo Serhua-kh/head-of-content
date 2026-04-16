@@ -4,4 +4,4 @@ Add accounts below to track for research. The fetch script will pull content fro
 
 | Username | Niche | Notes |
 |----------|-------|-------|
-| @example | niche | notes |
+| @hridhaymehraa | TBD | primary target for initial testing |
